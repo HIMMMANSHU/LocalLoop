@@ -1,6 +1,6 @@
 # LocalLoop
 
-Next.js + React + Tailwind frontend for a hyperlocal community app.
+Next.js + React + Tailwind + TypeScript frontend for a hyperlocal community app.
 
 ## Run locally
 
@@ -22,7 +22,7 @@ Then open `http://localhost:3000`.
 - Trusted local services
 - Functional create-post flow
 - Responsive desktop, tablet, and mobile navigation
-- Backend-ready structure with mock data/service layer in `lib/backend.js`
+- Backend-ready structure with mock data/service layer in `services/localLoopClient.ts`
 - Starter API route at `/api/health`
 
 ## Demo login
@@ -32,4 +32,4 @@ Then open `http://localhost:3000`.
 
 ## Backend implementation path
 
-The current app intentionally keeps auth and community data in `lib/backend.js` and `data/localData.js`. When the backend is ready, replace those local storage functions with real API calls while keeping the React pages/components mostly unchanged.
+The current app intentionally keeps auth and community data in `services/localLoopClient.ts` and `data/localData.ts`. When the backend is ready, replace those local storage functions with real API calls while keeping the React pages/components mostly unchanged.

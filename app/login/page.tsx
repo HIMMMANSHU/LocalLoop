@@ -1,4 +1,4 @@
-import { AuthPage } from "@/components/LocalLoopApp";
+import { AuthPage } from "@/components/pages/AuthPage";
 
 export default function Page() {
   return <AuthPage mode="login" />;

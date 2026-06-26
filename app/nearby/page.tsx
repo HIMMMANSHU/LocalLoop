@@ -1,4 +1,5 @@
-import { NearbyPage, ProtectedAppShell } from "@/components/LocalLoopApp";
+import { ProtectedAppShell } from "@/components/AppShell";
+import { NearbyPage } from "@/components/pages/NearbyPage";
 
 export default function Page() {
   return (
